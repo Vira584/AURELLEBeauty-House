@@ -1,37 +1,7 @@
 <!doctype html>
-<html lang="uk">
-<head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f3ed">
-  <meta name="description" content="AURELLE Beauty House — салон краси в Києві. Професійний догляд, перукарські послуги, нігтьовий сервіс та онлайн-запис.">
-  <title>AURELLE Beauty House — краса, що починається з турботи</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/styles.css">
-
-<style>
-  /* Critical fallback: keep the booking dialog closed until a user opens it. */
-  .modal-backdrop { display: none; }
-  .modal-backdrop.open { display: flex; }
-</style>
-
-</head>
-<body data-page="home">
-  <div id="site-header"></div><main id="app"></main><div id="site-footer"></div>
-  <div class="modal-backdrop" id="booking-modal" aria-hidden="true"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="booking-title">
-    <button class="modal-close" type="button" aria-label="Close" data-close-modal>×</button>
-    <p class="eyebrow" data-i18n="bookingEyebrow">ВАШ ЧАС ДЛЯ СЕБЕ</p><h2 id="booking-title" data-i18n="bookingTitle">Запис на послугу</h2>
-    <form id="booking-form" class="form-grid">
-      <label><span data-i18n="fieldName">Ваше ім’я</span><input name="name" required autocomplete="name"></label>
-      <label><span data-i18n="fieldPhone">Номер телефону</span><input name="phone" required type="tel" placeholder="+380"></label>
-      <label class="full"><span data-i18n="fieldService">Послуга</span><select name="service" id="booking-service" required></select></label>
-      <label><span data-i18n="fieldDate">Бажана дата</span><input name="date" type="date" required></label>
-      <label><span data-i18n="fieldTime">Бажаний час</span><select name="time" required><option value="">—</option><option>09:00</option><option>10:00</option><option>11:00</option><option>12:00</option><option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option><option>18:00</option><option>19:00</option></select></label>
-      <label class="full"><span data-i18n="fieldComment">Коментар (необов’язково)</span><textarea name="comment" rows="3"></textarea></label>
-      <button class="button button-dark full" type="submit" data-i18n="sendBooking">Надіслати заявку</button>
-      <p class="form-note full" data-i18n="demoNote">Демонстраційна форма: заявка зберігається у цьому браузері.</p>
-    </form><div class="form-success" id="booking-success" hidden></div>
-  </section></div>
-  <div class="toast" id="toast" role="status"></div>
-  <script src="assets/app.js"></script>
-</body></html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AURELLE Beauty House — салон краси"><title>Головна | AURELLE Beauty House</title><link rel="stylesheet" href="assets/styles.css"></head><body><header><div class="container nav"><a class="logo" href="index.html">AURELLE<small>BEAUTY HOUSE</small></a><nav class="navlinks"><a href="index.html">Головна</a><a href="services.html">Послуги та ціни</a><a href="about.html">Про нас</a><a href="team.html">Майстри</a><a href="gallery.html">Галерея</a><a href="contacts.html">Контакти</a></nav><a class="book" href="contacts.html#booking">Записатися</a></div></header>
+<main>
+<section class="hero"><div class="hero-copy"><span class="eyebrow">САЛОН КРАСИ · КИЇВ</span><h1>Краса, що<br><em>починається</em><br>з турботи.</h1><p>Простір, де професійний догляд поєднується з увагою до деталей. Відкрийте для себе час, присвячений собі.</p><a class="btn" href="services.html">Відкрити послуги ↗</a></div><div class="hero-photo" role="img" aria-label="Інтер’єр салону краси"></div></section>
+<section class="section"><div class="container center"><span class="eyebrow">ФІЛОСОФІЯ AURELLE</span><h2 class="section-title">Ваш ритуал краси — у правильному місці.</h2><p class="intro">AURELLE Beauty House — концепція сучасного салону краси в Києві. Ми об’єднуємо популярні напрями догляду в одному просторі, щоб кожен візит був комфортним і продуманим.</p><div class="cards"><article class="card"><span class="number">01</span><h3>Професійність</h3><p>Відповідальний підхід до кожної послуги та увага до побажань клієнта.</p></article><article class="card"><span class="number">02</span><h3>Комфорт</h3><p>Продуманий простір, турбота та повага до вашого часу.</p></article><article class="card"><span class="number">03</span><h3>Прозорість</h3><p>Зрозумілий прайс і погодження послуги до початку процедури.</p></article></div></div></section>
+<section class="section soft"><div class="container center"><span class="eyebrow">ВАШ ЧАС ДЛЯ СЕБЕ</span><h2 class="section-title">Дозвольте собі трохи більше турботи.</h2><p class="intro">Ознайомтеся з напрямами догляду та залиште заявку на бажаний візит.</p><p style="margin-top:28px"><a class="btn" href="contacts.html#booking">Запланувати візит</a></p></div></section>
+</main><footer><div class="container"><div class="footergrid"><div><a class="logo" style="color:#eee6da" href="index.html">AURELLE<small>BEAUTY HOUSE</small></a><p>Краса, що починається з турботи. Простір професійного догляду та уваги до деталей.</p></div><div><h3>Навігація</h3><p><a href="services.html">Послуги та ціни</a><br><a href="about.html">Про нас</a><br><a href="team.html">Наші майстри</a></p></div><div><h3>Контакти</h3><p>Київ, Україна<br><a href="mailto:v.lesyk@knute.edu.ua">v.lesyk@knute.edu.ua</a></p></div></div><div class="copyright">© Лесик Віра 2026 · v.lesyk@knute.edu.ua</div></div></footer></body></html>
